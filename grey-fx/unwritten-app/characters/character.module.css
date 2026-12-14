@@ -1,0 +1,198 @@
+.char {
+  display: inline-block;
+  position: relative;
+  line-height: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.char svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.blink {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: blink 4.8s infinite;
+}
+
+.breathe {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: breathe 3.4s ease-in-out infinite;
+}
+
+.earL {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: earL 6s ease-in-out infinite;
+}
+
+.earR {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: earR 6s ease-in-out 0.8s infinite;
+}
+
+.wave {
+  transform-box: fill-box;
+  transform-origin: 50% 8%;
+  animation: wave 0.9s ease-in-out infinite alternate;
+}
+
+.sway {
+  transform-box: fill-box;
+  transform-origin: 20% 80%;
+  animation: sway 2.6s ease-in-out infinite alternate;
+}
+
+.flapL {
+  transform-box: fill-box;
+  transform-origin: 100% 50%;
+  animation: flapL 0.32s ease-in-out infinite alternate;
+}
+
+.flapR {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  animation: flapR 0.32s ease-in-out infinite alternate;
+}
+
+.bob {
+  animation: bob 3.6s ease-in-out infinite;
+}
+
+.hop {
+  animation: hop 0.7s cubic-bezier(0.3, 0.8, 0.4, 1);
+}
+
+@keyframes blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  95.5% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1, 1);
+  }
+  50% {
+    transform: scale(1.012, 1.03);
+  }
+}
+
+@keyframes earL {
+  0%,
+  70%,
+  100% {
+    transform: rotate(0);
+  }
+  78% {
+    transform: rotate(-9deg);
+  }
+  86% {
+    transform: rotate(3deg);
+  }
+}
+
+@keyframes earR {
+  0%,
+  70%,
+  100% {
+    transform: rotate(0);
+  }
+  78% {
+    transform: rotate(8deg);
+  }
+  86% {
+    transform: rotate(-3deg);
+  }
+}
+
+@keyframes wave {
+  from {
+    transform: rotate(-126deg);
+  }
+  to {
+    transform: rotate(-98deg);
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-6deg);
+  }
+  to {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes flapL {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.3);
+  }
+}
+
+@keyframes flapR {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.3);
+  }
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes hop {
+  0% {
+    transform: translateY(0) scale(1, 1);
+  }
+  18% {
+    transform: translateY(0) scale(1.08, 0.9);
+  }
+  50% {
+    transform: translateY(-26px) scale(0.95, 1.07);
+  }
+  80% {
+    transform: translateY(0) scale(1.06, 0.94);
+  }
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blink,
+  .breathe,
+  .earL,
+  .earR,
+  .wave,
+  .sway,
+  .flapL,
+  .flapR,
+  .bob,
+  .hop {
+    animation: none;
+  }
+}

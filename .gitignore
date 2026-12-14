@@ -1,0 +1,15 @@
+/.bit/
+/.history
+/.vscode/
+/node_modules/
+/AGENTS.md
+/.mcp.json
+
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/.vite/
+*.log
+Thumbs.db

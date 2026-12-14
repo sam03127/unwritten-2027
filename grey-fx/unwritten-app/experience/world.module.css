@@ -1,0 +1,36 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.overlayBusy {
+  pointer-events: auto;
+}
+
+.effects {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  z-index: 70;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--paper);
+  border: 2px solid var(--blush);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 15px;
+  box-shadow: var(--shadow-soft);
+  white-space: nowrap;
+}

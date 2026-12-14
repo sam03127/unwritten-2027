@@ -1,0 +1,48 @@
+/* Design tokens for THE UNWRITTEN 2027 — one consistent fairytale universe. */
+:global(:root) {
+  --blush: #f6bfd2;
+  --rose-milk: #f9dce6;
+  --vanilla: #fff1d9;
+  --lilac: #dcc9f3;
+  --peach: #ffcdbd;
+  --mint: #cde8d6;
+  --gold: #e9c77d;
+  --rose: #e57f9c;
+  --ink: #6b4350;
+  --ink-soft: #9a6f7d;
+  --paper: #fffaf1;
+  --stroke: #c98f9e;
+  --font-ui: 'Nunito', 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-head: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-hand: 'Caveat', 'Bradley Hand', cursive;
+  --shadow-soft: 0 10px 30px rgba(201, 143, 158, 0.35);
+  --shadow-pop: 0 18px 40px rgba(201, 120, 150, 0.4);
+  --radius-pill: 999px;
+}
+
+:global(*),
+:global(*::before),
+:global(*::after) {
+  box-sizing: border-box;
+}
+
+:global(html),
+:global(body),
+:global(#root) {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+:global(body) {
+  background: var(--vanilla);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+:global(button) {
+  font-family: inherit;
+}
